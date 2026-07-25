@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Login Attempt System</h2>
+
+<script>
+    const correctUsername = "admin";
+    const correctPassword = "1234";
+
+    let loginSuccess = false;
+
+    for (let attempt = 1; attempt <= 3; attempt++) {
+
+        let username = prompt("Enter Username:");
+        let password = prompt("Enter Password:");
+
+        if (username === correctUsername && password === correctPassword) {
+            alert("Login Successful!");
+            loginSuccess = true;
+            break;
+        } else {
+            alert("Invalid Username or Password");
+
+            if (attempt < 3) {
+                alert("Attempts Remaining: " + (3 - attempt));
+            }
+        }
+    }
+
+    if (!loginSuccess) {
+        alert("System Locked! Maximum attempts reached.");
+    }
+</script>
+
+</body>
+</html>

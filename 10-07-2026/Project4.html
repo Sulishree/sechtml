@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .gallery {
+    padding: 80px 10%;
+    background: #111;
+    color: #fff;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.gallery p {
+    color: #bbb;
+    margin-bottom: 40px;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.08);
+    filter: brightness(1.1);
+    box-shadow: 0 15px 30px rgba(0,255,255,0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .gallery {
+        padding: 60px 5%;
+    }
+
+    .gallery h2 {
+        font-size: 2rem;
+    }
+
+    .gallery-grid img {
+        height: 220px;
+    }
+}
+    </style>
+</head>
+<body>
+    <section id="gallery" class="gallery">
+    <div class="container">
+        <h2>Image Gallery</h2>
+        <p>Explore our latest collection</p>
+
+        <div class="gallery-grid">
+            <img src="https://picsum.photos/400/300?random=1" alt="Gallery Image 1">
+            <img src="https://picsum.photos/400/300?random=2" alt="Gallery Image 2">
+            <img src="https://picsum.photos/400/300?random=3" alt="Gallery Image 3">
+            <img src="https://picsum.photos/400/300?random=4" alt="Gallery Image 4">
+            <img src="https://picsum.photos/400/300?random=5" alt="Gallery Image 5">
+            <img src="https://picsum.photos/400/300?random=6" alt="Gallery Image 6">
+        </div>
+    </div>
+</section>
+</body>
+</html>

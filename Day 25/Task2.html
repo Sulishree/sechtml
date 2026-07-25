@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h2>Email Validation Form</h2>
+
+<input type="text" id="email" placeholder="Enter your email">
+<button onclick="validateEmail()">Submit</button>
+
+<p id="message"></p>
+
+<script>
+function validateEmail() {
+    let email = document.getElementById("email").value;
+    let message = document.getElementById("message");
+
+    let pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (email === "") {
+        message.innerHTML = "Email field cannot be empty!";
+    } 
+    else if (!pattern.test(email)) {
+        message.innerHTML = "Please enter a valid email address!";
+    } 
+    else {
+        message.innerHTML = "Email submitted successfully!";
+    }
+}
+</script>
+</body>
+</html>

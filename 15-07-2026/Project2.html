@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Student Grade System</h2>
+
+    <script>
+        let marks = 78;
+        let grade;
+
+        if (marks >= 90) {
+            grade = "A";
+        } else if (marks >= 75) {
+            grade = "B";
+        } else if (marks >= 50) {
+            grade = "C";
+        } else {
+            grade = "Fail";
+        }
+
+        document.write("<h3>Marks: " + marks + "</h3>");
+        document.write("<h3>Grade: " + grade + "</h3>");
+    </script>
+</body>
+</html>

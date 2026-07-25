@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h2>Feedback Form</h2>
+
+    <input type="text" id="feedback" placeholder="Enter your feedback">
+
+    <button id="submitBtn">Submit</button>
+
+    <h3 id="message"></h3>
+
+    <script>
+        let button = document.getElementById("submitBtn");
+
+        button.addEventListener("click", function() {
+
+            let feedback = document.getElementById("feedback").value;
+
+            document.getElementById("message").innerHTML =
+                "Thank you for your feedback: " + feedback;
+        });
+    </script>
+
+</body>
+</html>

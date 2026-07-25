@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          body {
+            text-align: center;
+            font-family: Arial;
+            transition: 0.5s;
+        }
+
+        .box {
+            padding: 30px;
+            margin: 50px auto;
+            width: 300px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+     <div class="box" id="content">
+        <h1 id="heading">Welcome</h1>
+        <p id="text">This is a theme changer app.</p>
+    </div>
+
+    <button onclick="changeTheme()">Change Theme</button>
+
+    <script>
+        function changeTheme() {
+
+            document.body.style.backgroundColor = "black";
+
+            document.getElementById("heading").style.color = "white";
+
+            document.getElementById("text").style.color = "yellow";
+
+            document.getElementById("content").style.backgroundColor = "gray";
+        }
+    </script>
+
+</body>
+</html>

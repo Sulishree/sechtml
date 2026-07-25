@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    padding: 30px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #007bff;
+}
+    </style>
+</head>
+<body>
+        <h2>Dashboard</h2>
+
+    <div class="dashboard">
+        <div class="card">
+            <h3>Total Users</h3>
+            <p>1,250</p>
+        </div>
+
+        <div class="card">
+            <h3>Orders</h3>
+            <p>860</p>
+        </div>
+
+        <div class="card">
+            <h3>Revenue</h3>
+            <p>$12,500</p>
+        </div>
+
+        <div class="card">
+            <h3>Products</h3>
+            <p>320</p>
+        </div>
+
+        <div class="card">
+            <h3>Messages</h3>
+            <p>48</p>
+        </div>
+
+        <div class="card">
+            <h3>Notifications</h3>
+            <p>15</p>
+        </div>
+    </div>
+</body>
+</html>

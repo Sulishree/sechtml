@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 200px 1fr 150px;
+    grid-template-rows: 70px 1fr 60px;
+    grid-template-areas:
+        "header header header"
+        "sidebar content ."
+        "footer footer footer";
+    min-height: 100vh;
+    gap: 10px;
+}
+
+.header {
+    grid-area: header;
+    background: #3498db;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+.content {
+    grid-area: content;
+    background: #ecf0f1;
+    padding: 20px;
+}
+
+.footer {
+    grid-area: footer;
+    background: #34495e;
+    color: white;
+    padding: 20px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+    <header class="header">Header</header>
+    <aside class="sidebar">Sidebar</aside>
+    <main class="content">Content</main>
+    <footer class="footer">Footer</footer>
+</div>
+
+</body>
+</html>

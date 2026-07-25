@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+
+<input type="text" id="name" placeholder="Enter your name">
+<button onclick="validateName()">Submit</button>
+
+<p id="message"></p>
+
+<script>
+function validateName() {
+    let name = document.getElementById("name").value;
+    let message = document.getElementById("message");
+
+    if (name === "") {
+        message.innerHTML = "Name field cannot be empty!";
+    } else {
+        message.innerHTML = "Name submitted successfully!";
+    }
+}
+</script>
+</body>
+</html>

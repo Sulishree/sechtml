@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h2>Login System</h2>
+<script>
+    function login(username, password) {
+    const correctUsername = "admin";
+    const correctPassword = "1234";
+
+    if (username === correctUsername && password === correctPassword) {
+        return "Login Successful";
+    } else {
+        return "Login Failed";
+    }
+}
+
+console.log(login("admin", "1234")); // Login Successful
+console.log(login("user", "1111"));  // Login Failed
+</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Product Header */
+.product-header {
+    display: flex;
+    justify-content: space-between; /* Title left, filters right */
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #ddd;
+}
+
+/* Title */
+.product-header h2 {
+    color: #333;
+    font-size: 28px;
+}
+
+/* Filter Section */
+.filters {
+    display: flex;
+    gap: 15px;
+}
+
+.filters select {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.filters select:focus {
+    outline: none;
+    border-color: #007bff;
+}
+    </style>
+</head>
+<body>
+    <div class="product-header">
+        <h2>Our Products</h2>
+
+        <div class="filters">
+            <select>
+                <option>All Categories</option>
+                <option>Electronics</option>
+                <option>Fashion</option>
+                <option>Home</option>
+            </select>
+
+            <select>
+                <option>Sort By</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+                <option>Newest</option>
+            </select>
+        </div>
+    </div>
+</body>
+</html>

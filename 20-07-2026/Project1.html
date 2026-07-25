@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <h2>Product List Manager</h2>
+
+    <input type="text" id="product" placeholder="Enter product name">
+    <button onclick="addProduct()">Add Product</button>
+    <button onclick="removeProduct()">Remove Last Product</button>
+
+    <h3>Product List:</h3>
+    <ul id="list"></ul>
+
+    <script>
+        let products = ["Laptop", "Mobile", "Keyboard"];
+
+        function displayProducts() {
+            let list = document.getElementById("list");
+            list.innerHTML = "";
+
+            for (let product of products) {
+                let item = document.createElement("li");
+                item.textContent = product;
+                list.appendChild(item);
+            }
+        }
+
+        function addProduct() {
+            let productName = document.getElementById("product").value;
+
+            if (productName !== "") {
+                products.push(productName);
+                displayProducts();
+                document.getElementById("product").value = "";
+            }
+        }
+
+        function removeProduct() {
+            products.pop();
+            displayProducts();
+        }
+
+        displayProducts();
+    </script>
+</body>
+</html>

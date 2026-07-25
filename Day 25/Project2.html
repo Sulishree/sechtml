@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+
+        .form-box {
+            width: 300px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+
+        .success {
+            color: green;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Registration Form</h2>
+
+<div class="form-box">
+
+<form id="registerForm">
+
+    <label>Name</label>
+    <input type="text" id="name" placeholder="Enter name">
+    <p id="nameError" class="error"></p>
+
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Enter email">
+    <p id="emailError" class="error"></p>
+
+
+    <label>Phone</label>
+    <input type="text" id="phone" placeholder="Enter phone number">
+    <p id="phoneError" class="error"></p>
+
+
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Enter password">
+    <p id="passwordError" class="error"></p>
+
+
+    <button type="submit">Register</button>
+
+</form>
+
+<p id="success" class="success"></p>
+
+</div>
+
+
+<script>
+
+document.getElementById("registerForm").addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let phone = document.getElementById("phone").value;
+    let password = document.getElementById("password").value;
+
+    let valid = true;
+
+
+    // Clear old errors
+    document.querySelectorAll(".error").forEach(function(error){
+        error.innerHTML = "";
+    });
+
+    document.getElementById("success").innerHTML = "";
+
+
+    // Name validation
+    if(name === ""){
+        document.getElementById("nameError").innerHTML =
+        "Name is required";
+        valid = false;
+    }
+
+
+    // Email validation
+    let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if(email === ""){
+        document.getElementById("emailError").innerHTML =
+        "Email is required";
+        valid = false;
+    }
+    else if(!emailPattern.test(email)){
+        document.getElementById("emailError").innerHTML =
+        "Enter valid email";
+        valid = false;
+    }
+
+
+    // Phone validation
+    let phonePattern = /^[0-9]{10}$/;
+
+    if(phone === ""){
+        document.getElementById("phoneError").innerHTML =
+        "Phone number is required";
+        valid = false;
+    }
+    else if(!phonePattern.test(phone)){
+        document.getElementById("phoneError").innerHTML =
+        "Enter valid 10 digit phone number";
+        valid = false;
+    }
+
+
+    // Password validation
+    if(password === ""){
+        document.getElementById("passwordError").innerHTML =
+        "Password is required";
+        valid = false;
+    }
+    else if(password.length < 8){
+        document.getElementById("passwordError").innerHTML =
+        "Password must be at least 8 characters";
+        valid = false;
+    }
+
+
+    // Success message
+    if(valid){
+        document.getElementById("success").innerHTML =
+        "Registration successful!";
+    }
+
+});
+
+</script>
+    
+</body>
+</html>

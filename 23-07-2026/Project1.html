@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        .card {
+            width: 250px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        .card h2 {
+            color: navy;
+        }
+
+        .card p {
+            font-size: 18px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<div id="profileContainer"></div>
+
+<script>
+    // Profile Data
+    const profile = {
+        name: "Sulishree",
+        age: 25,
+        city: "Chennai"
+    };
+
+    // Select container
+    const container = document.getElementById("profileContainer");
+
+    // Create card
+    const card = document.createElement("div");
+    card.className = "card";
+
+    // Create name
+    const name = document.createElement("h2");
+    name.textContent = profile.name;
+
+    // Create age
+    const age = document.createElement("p");
+    age.textContent = "Age: " + profile.age;
+
+    // Create city
+    const city = document.createElement("p");
+    city.textContent = "City: " + profile.city;
+
+    // Add elements to card
+    card.appendChild(name);
+    card.appendChild(age);
+    card.appendChild(city);
+
+    // Display card
+    container.appendChild(card);
+</script>
+
+</body>
+</html>

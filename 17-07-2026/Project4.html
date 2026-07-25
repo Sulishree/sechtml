@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h2>Shopping Cart Total</h2>
+     <script>
+        function calculateTotal(prices) {
+    let total = 0;
+
+    for (let i = 0; i < prices.length; i++) {
+        total += prices[i];
+    }
+
+    return total;
+}
+
+let cart = [250, 500, 150, 100];
+
+console.log("Total Price: $" + calculateTotal(cart));
+     </script>
+</body>
+</html>

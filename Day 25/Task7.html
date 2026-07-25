@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Signup Form</h2>
+
+<input type="text" id="name" placeholder="Enter name"><br><br>
+
+<input type="email" id="email" placeholder="Enter email"><br><br>
+
+<input type="password" id="password" placeholder="Enter password"><br><br>
+
+<input type="password" id="confirmPassword" placeholder="Confirm password"><br><br>
+
+<button onclick="validateSignup()">Signup</button>
+
+<p id="message"></p>
+
+<script>
+function validateSignup() {
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+    let confirmPassword = document.getElementById("confirmPassword").value;
+    let message = document.getElementById("message");
+
+    if (name === "" || email === "" || password === "" || confirmPassword === "") {
+        message.innerHTML = "All fields are required!";
+    }
+    else if (password.length < 8) {
+        message.innerHTML = "Password must be at least 8 characters!";
+    }
+    else if (password !== confirmPassword) {
+        message.innerHTML = "Passwords do not match!";
+    }
+    else {
+        message.innerHTML = "Signup successful!";
+    }
+}
+</script>
+</body>
+</html>

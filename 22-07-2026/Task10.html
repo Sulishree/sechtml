@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          .card {
+            width: 250px;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="card">
+        <h2 id="name">Name: </h2>
+        <p id="age">Age: </p>
+        <p id="city">City: </p>
+    </div>
+
+    <br>
+
+    <input type="text" id="username" placeholder="Enter Name">
+    <input type="number" id="userage" placeholder="Enter Age">
+    <input type="text" id="usercity" placeholder="Enter City">
+
+    <button onclick="updateProfile()">Update Profile</button>
+
+
+    <script>
+        function updateProfile() {
+
+            let name = document.getElementById("username").value;
+            let age = document.getElementById("userage").value;
+            let city = document.getElementById("usercity").value;
+
+            document.getElementById("name").innerHTML = "Name: " + name;
+            document.getElementById("age").innerHTML = "Age: " + age;
+            document.getElementById("city").innerHTML = "City: " + city;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Fixed Sidebar */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100vh;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin: 15px 0;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    color: #f1c40f;
+}
+
+/* Main Content */
+.content {
+    margin-left: 220px; /* Same as sidebar width */
+    padding: 30px;
+    min-height: 100vh;
+    background: #f4f4f4;
+}
+
+.content h1,
+.content h2 {
+    margin-bottom: 15px;
+}
+
+.content p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+    </style>
+</head>
+<body>
+     <aside class="sidebar">
+        <h2>My Website</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <h1>Welcome</h1>
+        <p>
+            This is the main content area. The sidebar remains fixed
+            while this content scrolls.
+        </p>
+
+        <h2>Section 1</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+        <h2>Section 2</h2>
+        <p>Scroll down to see that only the content moves.</p>
+
+        <h2>Section 3</h2>
+        <p style="height:800px;">
+            Extra content to demonstrate scrolling...
+        </p>
+    </main>
+</body>
+</html>

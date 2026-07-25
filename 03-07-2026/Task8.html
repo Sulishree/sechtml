@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 30px;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 280px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+}
+
+.card p {
+    padding: 0 15px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.card button {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    background: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #0056b3;
+}
+    </style>
+</head>
+<body>
+    <div class="card-container">
+        <div class="card">
+            <img src="https://via.placeholder.com/300x180" alt="Card Image">
+            <h3>Card Title 1</h3>
+            <p>This is a simple card created using Flexbox.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x180" alt="Card Image">
+            <h3>Card Title 2</h3>
+            <p>Flexbox makes it easy to create responsive layouts.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x180" alt="Card Image">
+            <h3>Card Title 3</h3>
+            <p>Cards automatically wrap to the next row.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x180" alt="Card Image">
+            <h3>Card Title 4</h3>
+            <p>Resize the browser to see the responsive effect.</p>
+            <button>Read More</button>
+        </div>
+    </div>
+
+</body>
+</html>

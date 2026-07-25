@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h2>Profile Viewer</h2>
+
+    <p id="profileName">Name: </p>
+    <p id="profileAge">Age: </p>
+
+    <button onclick="showProfile()">Show Profile</button>
+
+    <script>
+        function showProfile() {
+
+            let name = "Sulishree";
+            let age = 20;
+
+            document.getElementById("profileName").innerHTML =
+                "Name: " + name;
+
+            document.getElementById("profileAge").innerHTML =
+                "Age: " + age;
+        }
+    </script>
+</body>
+</html>

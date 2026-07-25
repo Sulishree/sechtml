@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Theme Switcher</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+            background-color: white;
+            color: black;
+            transition: 0.3s;
+        }
+
+        .dark {
+            background-color: #222;
+            color: white;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        #messages {
+            width: 350px;
+            margin: 20px auto;
+            text-align: left;
+        }
+
+        .msg {
+            background: #f0f0f0;
+            margin: 8px 0;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        .dark .msg {
+            background: #444;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 id="heading">Light Theme</h2>
+
+    <button onclick="changeTheme()">Switch Theme</button>
+
+    <div id="messages"></div>
+
+<script>
+let darkMode = false;
+
+function changeTheme() {
+
+    let body = document.body;
+    let heading = document.getElementById("heading");
+    let messages = document.getElementById("messages");
+
+    darkMode = !darkMode;
+
+    if (darkMode) {
+        body.classList.add("dark");
+        heading.innerText = "Dark Theme Enabled";
+    } else {
+        body.classList.remove("dark");
+        heading.innerText = "Light Theme Enabled";
+    }
+
+    // Append message
+    let p = document.createElement("p");
+    p.className = "msg";
+    p.innerText = "Theme changed to " + (darkMode ? "Dark" : "Light");
+
+    messages.appendChild(p);
+}
+</script>
+    
+</body>
+</html>

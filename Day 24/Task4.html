@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+        #box {
+            width: 250px;
+            height: 100px;
+            background-color: orange;
+            text-align: center;
+            padding-top: 40px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="box" onmouseout="changeMessage()">
+        Move Mouse Away
+    </div>
+
+    <script>
+        function changeMessage() {
+            document.getElementById("box").style.backgroundColor = "gray";
+
+            document.getElementById("box").innerHTML =
+            "Mouse Left!";
+        }
+    </script>
+
+    
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display and Position Layout</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, sans-serif;
+        }
+
+        /* Header */
+        .header{
+            background:#3498db;
+            color:white;
+            padding:20px;
+            text-align:center;
+            position:sticky;
+            top:0;
+        }
+
+        /* Navigation */
+        .nav{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            background:#2c3e50;
+            padding:15px;
+        }
+
+        .nav a{
+            color:white;
+            text-decoration:none;
+        }
+
+        /* Main Layout */
+        .container{
+            display:flex;
+            min-height:400px;
+        }
+
+        /* Sidebar */
+        .sidebar{
+            width:200px;
+            background:#ecf0f1;
+            padding:20px;
+        }
+
+        /* Content */
+        .content{
+            flex:1;
+            padding:20px;
+            position:relative;
+            background:#f9f9f9;
+        }
+
+        /* Positioned Box */
+        .box{
+            width:120px;
+            height:120px;
+            background:tomato;
+            color:white;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            position:absolute;
+            top:30px;
+            right:30px;
+        }
+
+        /* Footer */
+        .footer{
+            background:#34495e;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Display + Position Layout</h1>
+    </header>
+
+    <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            <h3>Sidebar</h3>
+            <p>Menu 1</p>
+            <p>Menu 2</p>
+            <p>Menu 3</p>
+        </aside>
+
+        <main class="content">
+            <h2>Main Content</h2>
+            <p>
+                This layout uses <strong>display: flex</strong> to arrange
+                the sidebar and content side by side.
+            </p>
+
+            <div class="box">
+                Absolute Box
+            </div>
+        </main>
+
+    </div>
+
+    <footer class="footer">
+        © 2026 My Website
+    </footer>
+
+</body>
+</html>

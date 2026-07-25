@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h2>Product Details</h2>
+
+    <p id="productName">Product Name:</p>
+    <p id="productPrice">Price:</p>
+    <p id="productCategory">Category:</p>
+
+    <button onclick="showProduct()">Show Product</button>
+
+    <script>
+        function showProduct() {
+
+            let name = "Laptop";
+            let price = "$800";
+            let category = "Electronics";
+
+            document.getElementById("productName").innerHTML =
+                "Product Name: " + name;
+
+            document.getElementById("productPrice").innerHTML =
+                "Price: " + price;
+
+            document.getElementById("productCategory").innerHTML =
+                "Category: " + category;
+        }
+    </script>
+</body>
+</html>

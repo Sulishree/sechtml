@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "sidebar content"
+        "footer footer";
+    grid-template-columns: 220px 1fr;
+    grid-template-rows: 70px 1fr 60px;
+    min-height: 100vh;
+}
+
+.header {
+    grid-area: header;
+    background: #3498db;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.sidebar li {
+    padding: 10px 0;
+}
+
+.content {
+    grid-area: content;
+    background: #ecf0f1;
+    padding: 20px;
+}
+
+.footer {
+    grid-area: footer;
+    background: #34495e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+    <header class="header">Header</header>
+
+    <aside class="sidebar">
+        <h3>Sidebar</h3>
+        <ul>
+            <li>Home</li>
+            <li>Dashboard</li>
+            <li>Profile</li>
+            <li>Settings</li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <h2>Main Content</h2>
+        <p>
+            This is the main content section. CSS Grid makes it easy
+            to create responsive layouts.
+        </p>
+    </main>
+
+    <footer class="footer">
+        Footer
+    </footer>
+</div>
+</body>
+</html>

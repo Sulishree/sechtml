@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* General styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    background: #222;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #00bcd4;
+}
+
+.section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+}
+
+.home { background: #f4f4f4; }
+.about { background: #dfe6e9; }
+.services { background: #b2bec3; }
+.contact { background: #636e72; color: white; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">MyWebsite</div>
+    <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="section home">
+    <h1>Home</h1>
+</section>
+
+<section id="about" class="section about">
+    <h1>About</h1>
+</section>
+
+<section id="services" class="section services">
+    <h1>Services</h1>
+</section>
+
+<section id="contact" class="section contact">
+    <h1>Contact</h1>
+</section>
+</body>
+</html>

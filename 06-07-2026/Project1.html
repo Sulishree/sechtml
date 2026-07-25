@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    background: #1f2937;
+}
+
+/* Logo */
+.logo {
+    flex: 1;
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Menu */
+.menu {
+    flex: 2;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 35px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #38bdf8;
+}
+
+/* Button */
+.btn {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px 22px;
+    border: none;
+    background: #38bdf8;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Align button to the right */
+.navbar > .btn {
+    margin-left: auto;
+    max-width: fit-content;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">MyBrand</div>
+
+    <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <button class="btn">Sign In</button>
+</nav>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+    padding:20px;
+}
+
+/* Mobile First */
+.profile-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+    max-width:900px;
+    margin:auto;
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+.profile-image img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.profile-content{
+    text-align:center;
+}
+
+.profile-content h1{
+    margin-bottom:10px;
+}
+
+.profile-content h3{
+    color:#666;
+    margin-bottom:15px;
+}
+
+.profile-content p{
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+button{
+    background:#007bff;
+    color:#fff;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+/* Desktop */
+@media (min-width:768px){
+
+    .profile-container{
+        flex-direction:row;
+        align-items:center;
+        padding:40px;
+    }
+
+    .profile-image{
+        flex:1;
+        text-align:center;
+    }
+
+    .profile-content{
+        flex:2;
+        text-align:left;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="profile-container">
+
+    <div class="profile-image">
+        <img src="https://via.placeholder.com/250" alt="Profile Image">
+    </div>
+
+    <div class="profile-content">
+        <h1>Sulishree</h1>
+        <h3>Python full stack Developer</h3>
+
+        <p>
+            Passionate web developer with experience in HTML, CSS,
+            JavaScript, and responsive web design.
+        </p>
+
+        <button>Contact Me</button>
+    </div>
+
+</div>
+
+</body>
+</html>

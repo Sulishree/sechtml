@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Product Card</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            text-align:center;
+        }
+
+        .card{
+            width:250px;
+            margin:20px auto;
+            padding:20px;
+            border:1px solid #ccc;
+            border-radius:10px;
+            background:white;
+            box-shadow:0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .card h2{
+            color:#333;
+            margin-bottom:10px;
+        }
+
+        .price{
+            color:green;
+            font-size:20px;
+            font-weight:bold;
+        }
+
+        .category{
+            color:#666;
+            margin-top:8px;
+        }
+
+        button{
+            padding:10px 20px;
+            margin-top:20px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Product Card Generator</h1>
+
+<button onclick="createCard()">Generate Product Card</button>
+
+<div id="productContainer"></div>
+
+<script>
+function createCard(){
+
+    let productName = "Wireless Mouse";
+    let price = "₹799";
+    let category = "Electronics";
+
+    let card = document.createElement("div");
+    card.className = "card";
+
+    card.innerHTML = `
+        <h2>${productName}</h2>
+        <p class="price">${price}</p>
+        <p class="category">Category: ${category}</p>
+    `;
+
+    let container = document.getElementById("productContainer");
+    container.innerHTML = "";
+    container.appendChild(card);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.header,
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar {
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+.content {
+    background: #fff;
+    padding: 20px;
+}
+
+/* Tablet and Desktop */
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+    }
+
+    .sidebar {
+        flex: 1;
+    }
+
+    .content {
+        flex: 3;
+    }
+}
+    </style>
+</head>
+<body>
+    <header class="header">
+    <h1>My Website</h1>
+</header>
+
+<div class="container">
+    <aside class="sidebar">
+        <h2>Sidebar</h2>
+        <p>Navigation Links</p>
+    </aside>
+
+    <main class="content">
+        <h2>Main Content</h2>
+        <p>This is the main content section.</p>
+    </main>
+</div>
+
+<footer class="footer">
+    <p>&copy; 2026 My Website</p>
+</footer>
+</body>
+</html>

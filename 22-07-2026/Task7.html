@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <input type="text" id="name" placeholder="Enter your name">
+
+    <button onclick="updateMessage()">Update Welcome</button>
+
+    <h2 id="message">Welcome!</h2>
+
+    <script>
+        function updateMessage() {
+            let username = document.getElementById("name").value;
+
+            document.getElementById("message").innerHTML =
+                "Welcome, " + username + "!";
+        }
+    </script>
+</body>
+</html>

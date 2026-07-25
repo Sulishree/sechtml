@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+
+        .form-box {
+            width: 300px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+
+        .success {
+            color: green;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Checkout Form</h2>
+
+<div class="form-box">
+
+<form id="checkoutForm">
+
+    <label>Address</label>
+    <textarea id="address" placeholder="Enter address"></textarea>
+    <p id="addressError" class="error"></p>
+
+
+    <label>Phone</label>
+    <input type="text" id="phone" placeholder="Enter phone number">
+    <p id="phoneError" class="error"></p>
+
+
+    <label>Pincode</label>
+    <input type="text" id="pincode" placeholder="Enter pincode">
+    <p id="pincodeError" class="error"></p>
+
+
+    <button type="submit">Place Order</button>
+
+</form>
+
+<p id="success" class="success"></p>
+
+</div>
+
+
+<script>
+
+document.getElementById("checkoutForm").addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+    let address = document.getElementById("address").value;
+    let phone = document.getElementById("phone").value;
+    let pincode = document.getElementById("pincode").value;
+
+    let valid = true;
+
+
+    // Clear old errors
+    document.querySelectorAll(".error").forEach(function(error){
+        error.innerHTML = "";
+    });
+
+    document.getElementById("success").innerHTML = "";
+
+
+    // Address validation
+    if(address === ""){
+        document.getElementById("addressError").innerHTML =
+        "Address is required";
+        valid = false;
+    }
+
+
+    // Phone validation
+    if(phone === ""){
+        document.getElementById("phoneError").innerHTML =
+        "Phone number is required";
+        valid = false;
+    }
+
+
+    // Pincode validation
+    if(pincode === ""){
+        document.getElementById("pincodeError").innerHTML =
+        "Pincode is required";
+        valid = false;
+    }
+
+
+    // Success message
+    if(valid){
+        document.getElementById("success").innerHTML =
+        "Order placed successfully!";
+    }
+
+});
+
+</script>
+    
+</body>
+</html>

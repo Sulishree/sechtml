@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            transition: 0.5s;
+        }
+
+        .card {
+            width: 300px;
+            padding: 30px;
+            margin: 50px auto;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card" id="card">
+        <h2 id="title">Welcome</h2>
+        <p id="text">Theme changer app</p>
+
+        <button id="themeBtn">Change Theme</button>
+    </div>
+
+
+    <script>
+        let button = document.getElementById("themeBtn");
+        let card = document.getElementById("card");
+
+        // Click event - Change theme
+        button.addEventListener("click", function() {
+
+            document.body.style.backgroundColor = "black";
+            document.getElementById("title").style.color = "white";
+            document.getElementById("text").style.color = "yellow";
+            card.style.backgroundColor = "gray";
+
+        });
+
+
+        // Mouseover effect
+        button.addEventListener("mouseover", function() {
+            button.style.backgroundColor = "blue";
+            button.style.color = "white";
+        });
+
+
+        // Mouseout effect
+        button.addEventListener("mouseout", function() {
+            button.style.backgroundColor = "";
+            button.style.color = "black";
+        });
+    </script>
+
+    
+</body>
+</html>

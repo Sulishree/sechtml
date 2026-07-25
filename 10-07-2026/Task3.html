@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Navbar */
+header {
+    background: #111827; /* Dark Navy */
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #38bdf8; /* Sky Blue */
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+nav a:hover {
+    background: #38bdf8;
+    color: #111827;
+    transform: translateY(-2px);
+}
+
+/* Active Link (Optional) */
+nav a.active {
+    background: #f59e0b; /* Amber */
+    color: #fff;
+}
+
+/* Logo Hover */
+.logo:hover {
+    color: #f59e0b;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+    </style>
+</head>
+<body>
+    <header>
+    <h1 class="logo">TechNova</h1>
+
+    <nav>
+        <a href="#" class="active">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Products</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+</body>
+</html>

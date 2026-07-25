@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Signup Form</h2>
+
+<form id="signupForm">
+
+    <input type="text" id="name" placeholder="Enter name">
+    <p id="nameError" class="error"></p>
+
+    <input type="email" id="email" placeholder="Enter email">
+    <p id="emailError" class="error"></p>
+
+    <input type="password" id="password" placeholder="Enter password">
+    <p id="passwordError" class="error"></p>
+
+    <input type="password" id="confirmPassword" placeholder="Confirm password">
+    <p id="confirmError" class="error"></p>
+
+    <button type="submit">Signup</button>
+
+</form>
+
+<p id="success"></p>
+
+
+<script>
+
+document.getElementById("signupForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+    let confirmPassword = document.getElementById("confirmPassword").value;
+
+    let valid = true;
+
+    // Clear old messages
+    document.getElementById("nameError").innerHTML = "";
+    document.getElementById("emailError").innerHTML = "";
+    document.getElementById("passwordError").innerHTML = "";
+    document.getElementById("confirmError").innerHTML = "";
+    document.getElementById("success").innerHTML = "";
+
+
+    if (name === "") {
+        document.getElementById("nameError").innerHTML = "Name is required";
+        valid = false;
+    }
+
+    if (email === "") {
+        document.getElementById("emailError").innerHTML = "Email is required";
+        valid = false;
+    }
+
+    if (password === "") {
+        document.getElementById("passwordError").innerHTML = "Password is required";
+        valid = false;
+    }
+    else if (password.length < 8) {
+        document.getElementById("passwordError").innerHTML = 
+        "Password must be 8 characters";
+        valid = false;
+    }
+
+    if (confirmPassword === "") {
+        document.getElementById("confirmError").innerHTML = 
+        "Confirm password is required";
+        valid = false;
+    }
+    else if (password !== confirmPassword) {
+        document.getElementById("confirmError").innerHTML = 
+        "Passwords do not match";
+        valid = false;
+    }
+
+
+    if (valid) {
+        document.getElementById("success").innerHTML = 
+        "Signup successful!";
+    }
+
+});
+
+</script>
+
+    
+</body>
+</html>

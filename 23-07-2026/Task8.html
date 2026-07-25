@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="para">
+        <ul>
+            <li>apple</li>
+            <li>banana</li>
+            <li>Mango</li>
+        </ul>
+    </div>
+    <button onclick="removeItem()">Remove Item</button>
+
+    <script>
+        function removeItem() {
+            
+            let li = document.createElement("li");
+
+            
+            li.innerText = "Orange";
+
+           //document.getElementById("para").appendChild(li);
+           document.getElementById("para").remove();
+            //document.body.appendChild(p);
+        }
+    </script>    
+</body>
+</html>

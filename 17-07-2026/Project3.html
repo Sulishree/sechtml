@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h2>Grade Calculator</h2>
+     <script>
+        function getGrade(marks) {
+    if (marks >= 90) {
+        return "Grade A";
+    } else if (marks >= 75) {
+        return "Grade B";
+    } else if (marks >= 50) {
+        return "Grade C";
+    } else if (marks >= 35) {
+        return "Grade D";
+    } else {
+        return "Fail";
+    }
+}
+
+console.log(getGrade(95)); // Grade A
+console.log(getGrade(82)); // Grade B
+console.log(getGrade(60)); // Grade C
+console.log(getGrade(40)); // Grade D
+console.log(getGrade(25)); // Fail
+     </script>
+</body>
+</html>

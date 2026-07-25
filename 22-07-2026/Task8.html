@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="content">
+        Original Content
+    </div>
+
+    <button onclick="addHTML()">Insert HTML</button>
+
+    <script>
+        function addHTML() {
+            document.getElementById("content").innerHTML =
+            "<h2>Welcome to JavaScript DOM</h2><p>This HTML was added using innerHTML.</p>";
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+}
+
+.card p {
+    font-size: 18px;
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+.card button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #218838;
+}
+    </style>
+</head>
+<body>
+        <h1>Our Products</h1>
+
+    <div class="product-grid">
+        <div class="card">
+            <img src="https://picsum.photos/250?random=1" alt="Product 1">
+            <h3>Product 1</h3>
+            <p>$29.99</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/250?random=2" alt="Product 2">
+            <h3>Product 2</h3>
+            <p>$39.99</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/250?random=3" alt="Product 3">
+            <p>$49.99</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/250?random=4" alt="Product 4">
+            <p>$59.99</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/250?random=5" alt="Product 5">
+            <p>$69.99</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/250?random=6" alt="Product 6">
+            <p>$79.99</p>
+            <button>Buy Now</button>
+        </div>
+    </div>
+</body>
+</html>

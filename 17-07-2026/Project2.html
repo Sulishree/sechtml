@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>User Validation System</h2>
+
+    <script>
+        function login(username, password) {
+    const validUsername = "admin";
+    const validPassword = "1234";
+
+    if (username === validUsername && password === validPassword) {
+        return "Login Successful";
+    } else {
+        return "Invalid Username or Password";
+    }
+}
+
+console.log(login("admin", "1234")); // Login Successful
+console.log(login("admin", "1111")); // Invalid Username or Password
+    </script>
+</body>
+</html>

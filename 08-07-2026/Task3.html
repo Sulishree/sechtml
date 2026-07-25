@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    grid-template-areas: "sidebar content";
+    min-height: 100vh;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.sidebar li {
+    padding: 10px 0;
+}
+
+.content {
+    grid-area: content;
+    background-color: #ecf0f1;
+    padding: 20px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+    <aside class="sidebar">
+        <h2>Sidebar</h2>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Services</li>
+            <li>Contact</li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <h1>Main Content</h1>
+        <p>
+            This is the content area. The layout is created using
+            CSS Grid with <code>grid-template-areas</code>.
+        </p>
+    </main>
+</div>
+</body>
+</html>

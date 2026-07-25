@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h2>Product Search</h2>
+
+    <input type="text" id="searchBox" placeholder="Search product">
+
+    <h3 id="result">Search text will appear here</h3>
+
+
+    <script>
+        let searchInput = document.getElementById("searchBox");
+        let result = document.getElementById("result");
+
+        searchInput.addEventListener("input", function() {
+
+            result.innerHTML = "Searching for: " + searchInput.value;
+
+        });
+    </script>
+</body>
+</html>

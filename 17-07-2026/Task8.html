@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h2>Simple Calculator</h2>
+    <script>
+        function calculator(a, b, operator) {
+    switch (operator) {
+        case "+":
+            return a + b;
+        case "-":
+            return a - b;
+        case "*":
+            return a * b;
+        case "/":
+            return a / b;
+        default:
+            return "Invalid Operator";
+    }
+}
+
+console.log(calculator(10, 5, "+")); // 15
+console.log(calculator(10, 5, "-")); // 5
+console.log(calculator(10, 5, "*")); // 50
+console.log(calculator(10, 5, "/")); // 2
+    </script>
+</body>
+</html>

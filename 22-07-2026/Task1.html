@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <h1 id="heading">Original Heading</h1>
+    <p id="text">This is the original text.</p>
+
+    <button onclick="changeContent()">Change Text</button>
+
+    <script>
+        function changeContent() {
+            // Change heading text
+            document.getElementById("heading").innerHTML = "Welcome to JavaScript DOM";
+
+            // Change paragraph text
+            document.getElementById("text").innerHTML = "Text changed successfully using DOM!";
+        }
+    </script>
+</body>
+</html>

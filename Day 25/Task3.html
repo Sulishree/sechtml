@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Password Validation Form</h2>
+
+<input type="password" id="password" placeholder="Enter password">
+<button onclick="validatePassword()">Submit</button>
+
+<p id="message"></p>
+
+<script>
+function validatePassword() {
+    let password = document.getElementById("password").value;
+    let message = document.getElementById("message");
+
+    if (password === "") {
+        message.innerHTML = "Password field cannot be empty!";
+    }
+    else if (password.length < 8) {
+        message.innerHTML = "Password must be at least 8 characters!";
+    }
+    else {
+        message.innerHTML = "Password is valid!";
+    }
+}
+</script>
+</body>
+</html>
