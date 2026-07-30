@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <input type="text" id="taskInput" placeholder="Enter task">
+<button onclick="addTask()">Add Task</button>
+
+<ul id="taskList"></ul>
+    <script>
+        let taskList = document.getElementById("taskList");
+
+// Load saved tasks when the page opens
+window.onload = function () {
+    let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+
+    tasks.forEach(task => {
+        createTask(task);
+    });
+};
+
+// Add Task
+function addTask() {
+    let input = document.getElementById("taskInput");
+    let task = input.value.trim();
+
+    if (task === "") {
+        alert("Please enter a task!");
+        return;
+    }
+
+    createTask(task);
+    saveTask(task);
+
+    input.value = "";
+}
+
+// Create Task
+function createTask(task) {
+    let li = document.createElement("li");
+    li.innerHTML = `
+        ${task}
+        <button onclick="deleteTask(this)">Delete</button>
+    `;
+    taskList.appendChild(li);
+}
+
+// Save Task to localStorage
+function saveTask(task) {
+    let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+    tasks.push(task);
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+}
+
+// Delete Task
+function deleteTask(button) {
+    let task = button.parentElement.firstChild.textContent.trim();
+
+    let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+    tasks = tasks.filter(t => t !== task);
+
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+
+    button.parentElement.remove();
+}
+    </script>
+    
+</body>
+</html>

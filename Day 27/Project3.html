@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 20px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        #products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .card img {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            color: #333;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Product App</h2>
+
+    <div id="products"></div>
+
+    <script>
+        async function loadProducts() {
+            try {
+                const response = await fetch("https://fakestoreapi.com/products");
+
+                if (!response.ok) {
+                    throw new Error("Failed to fetch products");
+                }
+
+                const products = await response.json();
+                const container = document.getElementById("products");
+
+                products.forEach(product => {
+                    container.innerHTML += `
+                        <div class="card">
+                            <img src="${product.image}" alt="${product.title}">
+                            <h3>${product.title}</h3>
+                            <p class="price">$${product.price}</p>
+                        </div>
+                    `;
+                });
+
+            } catch (error) {
+                console.error("Error:", error);
+                document.getElementById("products").innerHTML =
+                    "<p style='color:red;'>Unable to load products.</p>";
+            }
+        }
+
+        loadProducts();
+    </script>
+
+    
+</body>
+</html>

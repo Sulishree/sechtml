@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 20px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            width: 250px;
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            margin: 6px 0;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>User Cards</h2>
+
+    <div class="container" id="userContainer"></div>
+
+    <script>
+        fetch("https://jsonplaceholder.typicode.com/users")
+            .then(response => response.json())
+            .then(users => {
+                const container = document.getElementById("userContainer");
+
+                users.forEach(user => {
+                    container.innerHTML += `
+                        <div class="card">
+                            <h3>${user.name}</h3>
+                            <p><strong>Username:</strong> ${user.username}</p>
+                            <p><strong>Email:</strong> ${user.email}</p>
+                            <p><strong>Phone:</strong> ${user.phone}</p>
+                            <p><strong>Website:</strong> ${user.website}</p>
+                        </div>
+                    `;
+                });
+            })
+            .catch(error => {
+                console.log("Error:", error);
+            });
+    </script>
+
+    
+</body>
+</html>
